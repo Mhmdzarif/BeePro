@@ -15,8 +15,6 @@ public static void main(String[] args) throws IOException, ClassNotFoundExceptio
       Scanner console=new Scanner(System.in);
       
       File file = new File("C:\\Users\\user\\Desktop\\Users.txt");
-      // Use a relative path to keep the data file with the project.
-      File file = new File("Users.dat");
       if(file.length()==0){
             Users AllUsers = new Users();
             Registration(AllUsers,console);
