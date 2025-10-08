@@ -93,7 +93,8 @@ public class BeeKeeper implements Serializable {
 
 	public Stock SearchStockByDate(Date d){
 		for(int i=0;i<stock.size();i++){
-			if(stock.get(i).getDateLogged()==d){
+			Date logged = stock.get(i).getDateLogged();
+			if(logged!=null && d!=null && logged.equals(d)){
 				return stock.get(i);
 			}
 		}

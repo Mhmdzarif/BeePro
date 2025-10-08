@@ -107,6 +107,7 @@ public static void main(String[] args) throws IOException, ClassNotFoundExceptio
                                         System.out.println(ANSI_RED + "Hive " + ANSI_GREEN + HiveSerialNb + ANSI_RED + " Already Exists!" + ANSI_RESET);
                                         break;  
                                 }
+                                console.nextLine(); // Consume the leftover newline character from previous console.next() or console.nextInt() calls.
                                 System.out.println(ANSI_YELLOW + "BEES:"  + ANSI_RESET);
                                 System.out.println(ANSI_YELLOW + "--------"  + ANSI_RESET);
                                 System.out.println(ANSI_CYAN + "Type Of Bee 'Species' :"  + ANSI_RESET);

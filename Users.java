@@ -19,9 +19,14 @@ public class Users implements Serializable{
     public String getEmail() {
 		return email;
 	}
-	public void setPassowrd(String password) {
-		this.password = password;
-	}
+    // keep old misspelled setter for compatibility
+    public void setPassowrd(String password) {
+        this.password = password;
+    }
+    // correct spelling
+    public void setPassword(String password) {
+        this.password = password;
+    }
     public String getPassword() {
 		return password;
 	}
